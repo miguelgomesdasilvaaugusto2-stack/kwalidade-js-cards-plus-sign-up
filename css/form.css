@@ -1,0 +1,139 @@
+nav {
+  padding: 25px 0 0 25px;
+}
+
+main {
+  padding: 0;
+}
+
+.return-form {
+  background-color: #ae00ff;
+  border-radius: 250px;
+  width: 100px;
+  height: 100px;
+}
+.return-form img {
+  max-width: 100px;
+  max-height: 100px;
+}
+.return-form:hover {
+  transform: translateX(10px) scale(1.1);
+  opacity: 1;
+}
+.return-form:active {
+  transform: scaleY(0.7) translateX(-10px);
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.global-tittle--nomargin {
+  text-align: right;
+  margin: 0;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+
+  padding: 25px 0 25px 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 30px;
+}
+
+input {
+  border: 2px solid #320049;
+  outline: 2px solid transparent;
+  outline-offset: 0px;
+  padding: 5px;
+  border-radius: 50px;
+
+  transition: outline-color 0.5s ease, outline-offset 0.3s ease, background-color 0.5s ease;
+}
+input:active {
+  outline-offset: 4px;
+}
+input:focus {
+  background-color: #37064e;
+  color: #ffffff;
+  outline-color: #37064e;
+}
+input:focus::placeholder {
+  color: #ffffff;
+}
+
+#form-link {
+  display: flex;
+  gap: 15px;
+}
+
+button {
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  justify-self: center;
+  border: none;
+  background-color: #37064e;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+
+  width: 33%;
+
+  padding: 30px;
+  border-radius: 50px;
+
+  transition:
+    padding 0.3s ease,
+    transform 0.4s ease,
+    font-size 0.3s ease;
+}
+button:hover {
+  padding: 15px;
+  font-size: 15px;
+  transform: translateY(-10px);
+}
+
+button:active {
+  padding: 5px;
+  font-size: 5px;
+}
+
+.login-img {
+  display: flex;
+  align-self: center;
+  min-width: 30px;
+  max-width: 40%;
+  height: auto;
+}
+
+@media (min-width: 700px) {
+  article {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  button {
+    padding: 10px;
+    font-size: 15px;
+    font-weight: normal;
+  }
+
+  @media (min-width: 1024px) {
+    article {
+      justify-content: space-around;
+    }
+  }
+}
