@@ -4,15 +4,15 @@ const cadastrarUsuario = () => {
     const usuarioName = document.getElementById('name').value;
     const usuarioEmail = document.getElementById('email').value;
     const usuarioPassword = document.getElementById('password').value;
-    const usuarioPasswordConfirmation = document.getElementById('password-confirmation');
-    const usuarioRg = document.getElementById('rg');
-    const usuarioCpf = document.getElementById('cpf');
-    const usuarioAdress = document.getElementById('adress');
-    const usuarioCep = document.getElementById('cep');
+    const usuarioPasswordConfirmation = document.getElementById('password-confirmation').value;
+    const usuarioRg = document.getElementById('rg').value;
+    const usuarioCpf = document.getElementById('cpf').value;
+    const usuarioAdress = document.getElementById('adress').value;
+    const usuarioCep = document.getElementById('cep').value;
     const usuarioCity = document.getElementById('city').value;
     const usuarioState = document.getElementById('state').value;
     const usuarioCountry = document.getElementById('country').value;
-    const usuarioBornRate = document.getElementById('birth-date');
+    const usuarioBornRate = document.getElementById('birth-date').value;
 
     const novaLista = [
         ...listaRecuperada,
